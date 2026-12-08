@@ -37,12 +37,6 @@ We're built on three values: **teamwork**, **responsibility** and **openness**. 
 | ⚡ **Electronics** | Electrical systems, solar array and energy management |
 | 📣 **Marketing & Logistics** | Communications, sponsors and logistics |
 
-## 💻 Repositories
-
-| Repository | Description | Stack |
-| :--- | :--- | :--- |
-| [**can-simulation-system**](https://github.com/SolarTeamMDU/can-simulation-system) | ESP32-based simulator of a Prohelion WaveSculptor22 motor controller. Implements the full CAN protocol with motor physics and thermal modelling, so the car's ECUs can be tested without the real hardware. | ![C++](https://img.shields.io/badge/C%2B%2B-081D31?logo=cplusplus&logoColor=white) ![ESP-IDF](https://img.shields.io/badge/ESP--IDF-081D31?logo=espressif&logoColor=white) ![CAN](https://img.shields.io/badge/CAN_bus-F06F00) |
-
 ## 🤝 Partners
 
 We couldn't build the car without our partners. See all of them at **[mdusolarteam.se/sponsors](https://mdusolarteam.se/sponsors.html)**.
