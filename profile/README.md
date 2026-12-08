@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://mdusolarteam.se/">
-  <img src="https://mdusolarteam.se/assets/MDU%20ST%20Logo%20full-BcqLJ0m3.png" alt="MDU Solar Team logo" width="420">
+  <img src="assets/logo.png" alt="MDU Solar Team logo" width="420">
 </a>
 
 ### ☀️ Mer än bara en solbil — *More than just a solar car.*
@@ -16,7 +16,7 @@ Students from Eskilstuna, Sweden, designing and building a race car powered enti
 
 </div>
 
-<img src="https://mdusolarteam.se/assets/TEAM-BWsptN2W.jpg" alt="MDU Solar Team at Circuit Zolder, Belgium" width="100%">
+<img src="assets/team-zolder.jpg" alt="MDU Solar Team at Circuit Zolder, Belgium" width="100%">
 
 <p align="center"><sub>The team at Circuit Zolder, Belgium</sub></p>
 
